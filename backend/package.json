@@ -1,0 +1,23 @@
+{
+  "name": "interview-buddy-backend",
+  "version": "1.0.0",
+  "description": "AI Interview Question Trainer Backend",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "lambda/analyze-resume",
+    "lambda/analyze-url",
+    "lambda/generate-questions",
+    "lambda/get-questions"
+  ],
+  "scripts": {
+    "dev": "node local-server.js",
+    "start": "node local-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.22.1",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1"
+  }
+}

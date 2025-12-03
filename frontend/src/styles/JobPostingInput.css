@@ -1,0 +1,45 @@
+.job-posting-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.job-posting-input input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.job-posting-input input:focus {
+  outline: none;
+  border-color: #667eea;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.job-posting-input input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.job-posting-input button {
+  padding: 12px;
+  background-color: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.job-posting-input button:hover:not(:disabled) {
+  background-color: #5568d3;
+}
+
+.job-posting-input button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

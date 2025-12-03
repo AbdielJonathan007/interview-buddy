@@ -1,0 +1,9 @@
+{
+    "Region": "us-east-1",
+    "UserPoolId": "us-east-1_l56qLJiMG",
+    "ClientId": "1099itb319evbk7lfoce6j2tjc",
+    "CognitoDomain": "interview-buddy-de2f04de.auth.us-east-1.amazoncognito.com",
+    "S3BucketName": "interview-buddy-frontend-de2f04de",
+    "S3WebsiteURL": "http://interview-buddy-frontend-de2f04de.s3-website-us-east-1.amazonaws.com",
+    "LambdaRoleArn": "arn:aws:iam::486395465095:role/interview-buddy-lambda-role"
+}
