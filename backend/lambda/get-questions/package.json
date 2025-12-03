@@ -6,6 +6,7 @@
   "dependencies": {
     "aws-sdk": "^2.1400.0",
     "jsonwebtoken": "^9.0.2",
+    "node-fetch": "^3.3.0",
     "pg": "^8.11.0"
   }
 }

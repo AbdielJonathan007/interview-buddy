@@ -23,16 +23,15 @@ Once your site is active on Cloudflare:
 1.  Go to **DNS** > **Records**.
 2.  Add a **CNAME** record:
     - **Name**: `@` (root) or `www`
-    - **Target**: Your S3 Bucket Website Endpoint (e.g., `interview-buddy-frontend-xyz.s3-website-us-east-1.amazonaws.com`)
+    - **Target**: `abdielcloud.live.s3-website-us-east-1.amazonaws.com`
     - **Proxy status**: **Proxied** (Orange Cloud) - This is critical for CDN and Security.
 3.  Save the record.
 
 ## Step 3: Configure SSL/TLS
 1.  Go to **SSL/TLS** > **Overview**.
-2.  Set encryption mode to **Full** or **Full (Strict)**.
-    - **Flexible**: Use if your S3 bucket does not support HTTPS (standard S3 website endpoints are HTTP).
-    - **Full**: Use if you have CloudFront in front of S3 with an SSL certificate.
-    - *Recommendation*: Since we are using S3 static hosting directly behind Cloudflare, set to **Flexible** initially. If you set up CloudFront as well, use **Full**.
+32. Set encryption mode to **Flexible**.
+    - **Flexible**: **REQUIRED** when using S3 static website hosting directly. S3 website endpoints (http) do not support HTTPS, so Cloudflare must connect via HTTP.
+    - **Full/Full (Strict)**: Will cause **Error 522** because Cloudflare tries to connect to S3 on port 443 (HTTPS), which is closed on S3 website endpoints.
 
 3.  Go to **SSL/TLS** > **Edge Certificates**.
 4.  Ensure **Always Use HTTPS** is enabled.
